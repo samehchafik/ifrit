@@ -1,0 +1,182 @@
+{
+  "Épices (cannelle, clou)": {
+    "x": 0,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Soie": {
+    "x": 150,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Tapis persans": {
+    "x": 300,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Encens / myrrhe": {
+    "x": 450,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Verre soufflé": {
+    "x": 600,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Safran": {
+    "x": 750,
+    "y": 0,
+    "width": 150,
+    "height": 150
+  },
+  "Papier": {
+    "x": 0,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Cuir / maroquinerie": {
+    "x": 150,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Dattes": {
+    "x": 300,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Perles / bijoux": {
+    "x": 450,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Chevaux / dromadaires": {
+    "x": 600,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Sucre brut": {
+    "x": 750,
+    "y": 150,
+    "width": 150,
+    "height": 150
+  },
+  "Sel": {
+    "x": 0,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Céramiques": {
+    "x": 150,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Métaux (cuivre, or, argent)": {
+    "x": 300,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Indigo": {
+    "x": 450,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Coton": {
+    "x": 600,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Ambre": {
+    "x": 750,
+    "y": 300,
+    "width": 150,
+    "height": 150
+  },
+  "Corail": {
+    "x": 0,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Ébène": {
+    "x": 150,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Tissus brodés": {
+    "x": 300,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Encres": {
+    "x": 450,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Porcelaine": {
+    "x": 600,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Musc": {
+    "x": 750,
+    "y": 450,
+    "width": 150,
+    "height": 150
+  },
+  "Papyrus": {
+    "x": 0,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  },
+  "Plumes d’autruche": {
+    "x": 150,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  },
+  "Henna": {
+    "x": 300,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  },
+  "Café": {
+    "x": 450,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  },
+  "Noix de muscade": {
+    "x": 600,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  },
+  "Thé": {
+    "x": 750,
+    "y": 600,
+    "width": 150,
+    "height": 150
+  }
+}

@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+
+import sys
+import struct
+import psycopg2
+import hashlib
+
+def log(msg):
+    with open("/tmp/ejabberd_auth.log", "a") as log_file:
+        log_file.write(msg + "\n")
+
+def read_stdin():
+    length = sys.stdin.buffer.read(2)
+    if not length:
+        return None
+    size = struct.unpack('>H', length)[0]
+    return sys.stdin.buffer.read(size).decode()
+
+def send_response(success):
+    response = b'\x00\x01\x31' if success else b'\x00\x01\x30'
+    sys.stdout.buffer.write(response)
+    sys.stdout.flush()
+    log(f"Sent: {1 if success else 0}")
+
+try:
+    conn = psycopg2.connect(dbname="ifrit", user="ifrit", password="Aqw@756", host="localhost")
+    cursor = conn.cursor()
+
+    while True:
+        data = read_stdin()
+        if data is None:
+            break
+
+        log(f"Received: {data}")
+        parts = data.strip().split(':')
+
+        if len(parts) < 3:
+            send_response(False)
+            continue
+
+        command, username, domain = parts[0], parts[1], parts[2]
+
+        if command == "auth":
+            if len(parts) < 4:
+                send_response(False)
+                continue
+            password = parts[3]
+            cursor.execute("SELECT password FROM game.users WHERE pseudo ilike %s", (username,))
+            result = cursor.fetchone()
+            hashed_password = hashlib.sha512(password.encode('utf-8') + b"870000").hexdigest()
+            log(f"User: {username}, Input hash: {hashed_password}, DB hash: {result[0] if result else 'None'}")
+            send_response(result and result[0] == hashed_password)
+
+        elif command == "isuser":
+            cursor.execute("SELECT pseudo FROM game.users WHERE pseudo ilike %s", (username,))
+            result = cursor.fetchone()
+            send_response(bool(result))
+
+        else:
+            send_response(False)
+
+except Exception as e:
+    log(f"ERROR: {str(e)}")
+    send_response(False)

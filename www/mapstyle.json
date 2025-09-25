@@ -1,0 +1,32 @@
+{
+    "version": 8,
+    "sources": {
+       
+        "osm": {
+            "type": "raster",
+            "tiles___": ["https://a.tile.openstreetmap.org/{z}/{x}/{y}.png"],
+            "tiles__": ["http://127.0.0.1:5418/tiles/{z}/{x}/{y}.png"],
+            "tiles_": ["http://ifrit.fr/tiles/{z}/{x}/{y}.png"],
+            "_tiles": ["https://api.maptiler.com/tiles/satellite-v2/{z}/{x}/{y}.jpg?key=vhlXPAkOqVvcfZalw75z"],
+            "tiles": ["https://ifrit.fr/maptiler/{z}/{x}/{y}.jpg"],
+            "_tiles": ["http://127.0.0.1:5418/maptiler/{z}/{x}/{y}.jpg"],
+            "_tiles": ["https://tile.nextzen.org/tilezen/terrain/v1/512/terrarium/{z}/{x}/{y}.png?api_key=dmlO1fVQRPKI-GrVIYJ1YA&"],
+            
+            "tileSize": 256,
+            "attribution": "&copy; OpenStreetMap Contributors",
+            "maxzoom": 14,
+            "minzoom": 2
+        }
+    },
+    "layers": [
+        
+      
+        {
+            "id": "osm",
+            "type": "raster",
+            "visibility": "none",
+            "source": "osm"
+        }
+    ],
+    "sky": {}
+}
